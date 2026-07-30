@@ -1,0 +1,18 @@
+name: glocknerstudios
+
+services:
+  glocknerstudios:
+    image: ghcr.io/${GITHUB_REPOSITORY_OWNER:-felixkriechbaum}/glocknerstudios:latest
+    container_name: glocknerstudios-1
+    restart: unless-stopped
+    networks:
+      - public
+    ports:
+      - "127.0.0.1:2999:3000"
+    environment:
+      - NODE_ENV=production
+
+networks:
+  public:
+    name: public
+    external: true

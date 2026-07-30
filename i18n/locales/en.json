@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Glocknerstudios",
+    "subtitle": "Indie Developer from Austria",
+    "description": "I build web apps and SaaS products with a passion for good design and solid engineering."
+  },
+  "projects": {
+    "title": "Projects",
+    "assetlink": {
+      "name": "AssetLink",
+      "description": "Your game asset library in the cloud. Upload assets, preview them in the browser, organize your collection, and export for Unity, Godot & more.",
+      "tags": "Nuxt · Vue · .NET · Firebase · S3"
+    },
+    "sharedplates": {
+      "name": "SharedPlates",
+      "description": "Cook together, enjoy together. The platform for sharing and discovering recipes in your community.",
+      "tags": "Nuxt · Vue · Tailwind"
+    },
+    "visit": "Visit"
+  },
+  "about": {
+    "title": "About me",
+    "intro": "Hi, I'm Felix — a software developer from Austria with a passion for modern web technologies and clean architecture.",
+    "background": "By day I work as a developer, and on the side I build my own projects that excite me. From frontend to backend to infrastructure — I enjoy taking products from idea to deployment.",
+    "hobbies": "Away from the desk, I enjoy cycling, badminton, and climbing. But the most important time belongs to my family.",
+    "stack_title": "Tech Stack",
+    "stack": "Vue / Nuxt · .NET / C# · TypeScript · Tailwind CSS · Firebase · Docker · PostgreSQL · S3",
+    "location": "Location: Austria"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "imprint": "Imprint",
+    "copyright": "© {year} Glocknerstudios. All rights reserved."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "Protecting your personal data is important to me. This page informs you about what data is processed when you visit this website.",
+    "responsible_title": "Responsible party",
+    "responsible_text": "Felix Kriechbaum, Velmerstraße 1a/3/2, 2482 Münchendorf, Austria",
+    "hosting_title": "Hosting & server logs",
+    "hosting_text": "This website is operated by an external hosting provider. When you access the site, technical data (IP address, time of access, requested page, browser type) is automatically stored in server log files. This data is necessary for secure operation and is deleted after 30 days. Legal basis: Art. 6(1)(f) GDPR (legitimate interest).",
+    "cookies_title": "Cookies",
+    "cookies_text": "This website only uses a technically necessary cookie (gs_locale) that stores your language preference. This cookie is required for the website to function and does not require consent. No tracking or analytics cookies are used.",
+    "no_tracking_title": "No tracking or analytics",
+    "no_tracking_text": "No analytics tools (such as Google Analytics), tracking pixels, social media plugins, or external advertising services are used.",
+    "fonts_title": "Fonts (Google Fonts)",
+    "fonts_text": "This website uses fonts from Google Fonts. When loading the page, a connection to servers of Google LLC (USA) is established, during which your IP address is transmitted to Google. Legal basis: Art. 6(1)(f) GDPR (legitimate interest in an appealing presentation). More information can be found in Google's privacy policy: https://policies.google.com/privacy",
+    "rights_title": "Your rights",
+    "rights_text": "You have the right to access, rectification, erasure, restriction of processing, data portability, and objection. For questions, contact:",
+    "authority_title": "Right to complain",
+    "authority_text": "You have the right to file a complaint with the Austrian Data Protection Authority (dsb.gv.at).",
+    "back": "Back to homepage"
+  },
+  "imprint": {
+    "title": "Imprint",
+    "info_obligation": "Information obligation according to §5 E-Commerce Act (Austria)",
+    "owner": "Felix Kriechbaum",
+    "trade_name": "Glocknerstudios",
+    "address": "Velmerstraße 1a/3/2, 2482 Münchendorf",
+    "country": "Austria",
+    "email": "Email",
+    "disclaimer_title": "Disclaimer",
+    "disclaimer_text": "Despite careful content control, I assume no liability for the content of external links. The operators of linked pages are solely responsible for their content.",
+    "back": "Back to homepage"
+  }
+}

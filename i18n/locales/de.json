@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "projects": "Projekte",
+    "about": "Über mich",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Glocknerstudios",
+    "subtitle": "Indie-Entwickler aus Österreich",
+    "description": "Ich baue Web-Apps und SaaS-Produkte mit Leidenschaft für gutes Design und solide Technik."
+  },
+  "projects": {
+    "title": "Projekte",
+    "assetlink": {
+      "name": "AssetLink",
+      "description": "Deine Game-Asset-Bibliothek in der Cloud. Lade Assets hoch, sieh sie direkt im Browser an, organisiere deine Sammlung und exportiere für Unity, Godot & Co.",
+      "tags": "Nuxt · Vue · .NET · Firebase · S3"
+    },
+    "sharedplates": {
+      "name": "SharedPlates",
+      "description": "Gemeinsam kochen, gemeinsam genießen. Die Plattform zum Teilen und Entdecken von Rezepten in deiner Community.",
+      "tags": "Nuxt · Vue · Tailwind"
+    },
+    "visit": "Besuchen"
+  },
+  "about": {
+    "title": "Über mich",
+    "intro": "Hi, ich bin Felix — Softwareentwickler aus Österreich mit einer Leidenschaft für moderne Web-Technologien und saubere Architektur.",
+    "background": "Hauptberuflich arbeite ich als Entwickler, nebenbei baue ich eigene Projekte die mich begeistern. Vom Frontend über Backend bis zur Infrastruktur — ich mag es, Produkte von der Idee bis zum Deployment zu begleiten.",
+    "hobbies": "Als Ausgleich zum Büroalltag bin ich gerne am Rad, auf dem Badminton-Court oder in der Kletterhalle unterwegs. Die wichtigste Zeit gehört aber meiner Familie.",
+    "stack_title": "Tech-Stack",
+    "stack": "Vue / Nuxt · .NET / C# · TypeScript · Tailwind CSS · Firebase · Docker · PostgreSQL · S3",
+    "location": "Standort: Österreich"
+  },
+  "footer": {
+    "privacy": "Datenschutz",
+    "imprint": "Impressum",
+    "copyright": "© {year} Glocknerstudios. Alle Rechte vorbehalten."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "intro": "Der Schutz deiner persönlichen Daten ist mir wichtig. Diese Seite informiert dich darüber, welche Daten beim Besuch dieser Website verarbeitet werden.",
+    "responsible_title": "Verantwortlicher",
+    "responsible_text": "Felix Kriechbaum, Velmerstraße 1a/3/2, 2482 Münchendorf, Österreich",
+    "hosting_title": "Hosting & Server-Logs",
+    "hosting_text": "Diese Website wird bei einem externen Hosting-Anbieter betrieben. Beim Aufruf der Seite werden automatisch technische Daten (IP-Adresse, Zeitpunkt des Zugriffs, angeforderte Seite, Browser-Typ) in Server-Logfiles gespeichert. Diese Daten sind für den sicheren Betrieb der Website erforderlich und werden nach 30 Tagen gelöscht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse).",
+    "cookies_title": "Cookies",
+    "cookies_text": "Diese Website verwendet ausschließlich einen technisch notwendigen Cookie (gs_locale), der deine Spracheinstellung speichert. Dieser Cookie ist für die Funktion der Website erforderlich und bedarf keiner Einwilligung. Es werden keine Tracking- oder Analyse-Cookies eingesetzt.",
+    "no_tracking_title": "Kein Tracking & keine Analyse",
+    "no_tracking_text": "Es werden keine Analyse-Tools (wie Google Analytics), Tracking-Pixel, Social-Media-Plugins oder externe Werbedienste eingesetzt.",
+    "fonts_title": "Schriftarten (Google Fonts)",
+    "fonts_text": "Diese Website verwendet Schriftarten von Google Fonts. Beim Laden der Seite wird eine Verbindung zu Servern von Google LLC (USA) hergestellt, wobei deine IP-Adresse an Google übertragen wird. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer ansprechenden Darstellung). Weitere Informationen findest du in der Datenschutzerklärung von Google: https://policies.google.com/privacy",
+    "rights_title": "Deine Rechte",
+    "rights_text": "Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Bei Fragen wende dich an:",
+    "authority_title": "Beschwerderecht",
+    "authority_text": "Du hast das Recht, eine Beschwerde bei der Österreichischen Datenschutzbehörde (dsb.gv.at) einzureichen.",
+    "back": "Zurück zur Startseite"
+  },
+  "imprint": {
+    "title": "Impressum",
+    "info_obligation": "Informationspflicht laut §5 E-Commerce Gesetz",
+    "owner": "Felix Kriechbaum",
+    "trade_name": "Glocknerstudios",
+    "address": "Velmerstraße 1a/3/2, 2482 Münchendorf",
+    "country": "Österreich",
+    "email": "E-Mail",
+    "disclaimer_title": "Haftungsausschluss",
+    "disclaimer_text": "Trotz sorgfältiger inhaltlicher Kontrolle übernehme ich keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.",
+    "back": "Zurück zur Startseite"
+  }
+}
