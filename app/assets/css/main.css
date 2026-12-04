@@ -1,35 +1,44 @@
 @import "tailwindcss";
 
 @theme {
-  --color-glacier-900: #0f2942;
-  --color-glacier-800: #1e3a5f;
-  --color-glacier-700: #2a4f7a;
-  --color-glacier-600: #3a6694;
-  --color-glacier-500: #4a7c9e;
-  --color-glacier-400: #6b9ab8;
-  --color-glacier-300: #8fb8d2;
-  --color-glacier-200: #b8d6e8;
-  --color-glacier-100: #e0eff7;
-  --color-glacier-50: #f0f7fc;
+  /* Alpine palette: snow, ice, granite, rock and the red of Austrian trail markers */
+  --color-snow: #f5f7f8;
+  --color-ice: #d6e6ed;
+  --color-line: #dce3e7;
+  --color-granite: #5e6b73;
+  --color-rock: #1e272c;
+  --color-trail: #c4122f;
+  --color-trail-dark: #9e0e25;
 
-  --color-amber-500: #f59e0b;
-  --color-amber-400: #fbbf24;
-
-  --font-display: "Space Grotesk", sans-serif;
-  --font-sans: "DM Sans", sans-serif;
-
-  --shadow-card: 0 1px 3px rgba(15, 41, 66, 0.04), 0 6px 16px rgba(15, 41, 66, 0.06);
-  --shadow-card-hover: 0 4px 12px rgba(15, 41, 66, 0.08), 0 16px 40px rgba(15, 41, 66, 0.12);
-  --shadow-nav: 0 1px 2px rgba(15, 41, 66, 0.04), 0 4px 12px rgba(15, 41, 66, 0.06);
-  --shadow-glow: 0 0 60px rgba(74, 124, 158, 0.15);
+  --font-display: "Barlow Semi Condensed", "Barlow", sans-serif;
+  --font-sans: "Barlow", sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
   font-family: var(--font-sans);
-  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 50%, #f0f7fc 100%);
-  min-height: 100vh;
+  background: var(--color-snow);
+  color: var(--color-rock);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-trail);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--color-trail);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

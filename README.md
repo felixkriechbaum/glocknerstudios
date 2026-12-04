@@ -11,7 +11,9 @@
 <p align="center">
   <a href="https://glocknerstudios.at">glocknerstudios.at</a> ·
   <a href="https://assetlink.app">AssetLink</a> ·
-  <a href="https://sharedplates.at">SharedPlates</a>
+  <a href="https://sharedplates.at">SharedPlates</a> ·
+  <a href="https://letryvo.com">Letryvo</a> ·
+  <a href="https://budget.grantig.at">Budget</a>
 </p>
 
 ---
@@ -26,13 +28,15 @@ My personal developer portfolio — a minimal, fast single-page site showcasing 
 |---------|-------------|
 | **[AssetLink](https://assetlink.app)** | Game asset library in the cloud — upload, preview, organize, export for Unity/Godot |
 | **[SharedPlates](https://sharedplates.at)** | Community platform for sharing and discovering recipes |
+| **[Letryvo](https://letryvo.com)** | Self-hosted PWA mail client for Gmail, Outlook and any IMAP/SMTP mailbox |
+| **[Budget](https://budget.grantig.at)** | Household budget for two, synced from the bank via Open Banking |
 
 ## Tech
 
 - **Nuxt 4.5** — Vue 3, file-based routing, SSR
 - **Tailwind CSS 4.3** — utility-first styling
 - **Font Awesome Pro** — icons
-- **Space Grotesk + DM Sans** — typography
+- **Barlow + Barlow Semi Condensed** — typography
 - **Docker** — containerized deployment
 - **GitHub Actions** — CI/CD to GHCR
 

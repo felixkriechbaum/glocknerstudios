@@ -6,36 +6,50 @@
   },
   "hero": {
     "title": "Glocknerstudios",
-    "subtitle": "Indie Developer from Austria",
-    "description": "I build web apps and SaaS products with a passion for good design and solid engineering."
+    "subtitle": "Felix Kriechbaum, indie developer from Austria",
+    "description": "I build web apps I need every day myself and run them on my own servers. From the first idea to deployment.",
+    "cta_projects": "See projects",
+    "map_label": "Contour map around the summit of the Grossglockner, 3798 m"
   },
   "projects": {
     "title": "Projects",
     "assetlink": {
       "name": "AssetLink",
       "description": "Your game asset library in the cloud. Upload assets, preview them in the browser, organize your collection, and export for Unity, Godot & more.",
-      "tags": "Nuxt · Vue · .NET · Firebase · S3"
+      "tags": "Nuxt, .NET, Firebase, S3"
     },
     "sharedplates": {
       "name": "SharedPlates",
       "description": "Cook together, enjoy together. The platform for sharing and discovering recipes in your community.",
-      "tags": "Nuxt · Vue · Tailwind"
+      "tags": "Nuxt, Vue, Tailwind"
     },
-    "visit": "Visit"
+    "intro": "Four apps I build and run alongside my day job. Each one is live and in use.",
+    "letryvo": {
+      "name": "Letryvo",
+      "description": "Gmail, Outlook and any other mailbox in one app. Self-hosted, with push notifications on your phone and desktop. Your mail stays with you.",
+      "tags": "Nuxt, IMAP/SMTP, OAuth, Web Push, PWA"
+    },
+    "budget": {
+      "name": "Budget",
+      "description": "A household budget for two: pulls transactions straight from the bank account, sorts them into categories by rules and shows what is left for the month.",
+      "tags": "Nuxt, SQLite, Drizzle, Open Banking, PWA"
+    }
   },
   "about": {
     "title": "About me",
     "intro": "Hi, I'm Felix — a software developer from Austria with a passion for modern web technologies and clean architecture.",
     "background": "By day I work as a developer, and on the side I build my own projects that excite me. From frontend to backend to infrastructure — I enjoy taking products from idea to deployment.",
     "hobbies": "Away from the desk, I enjoy cycling, badminton, and climbing. But the most important time belongs to my family.",
-    "stack_title": "Tech Stack",
-    "stack": "Vue / Nuxt · .NET / C# · TypeScript · Tailwind CSS · Firebase · Docker · PostgreSQL · S3",
-    "location": "Location: Austria"
+    "stack_title": "Tools",
+    "stack": "Vue and Nuxt, .NET and C#, TypeScript, Tailwind CSS, PostgreSQL and SQLite, Firebase, Docker, S3",
+    "location": "Münchendorf, Lower Austria",
+    "location_title": "Location"
   },
   "footer": {
     "privacy": "Privacy",
     "imprint": "Imprint",
-    "copyright": "© {year} Glocknerstudios. All rights reserved."
+    "copyright": "© {year} Glocknerstudios. All rights reserved.",
+    "email": "Email"
   },
   "privacy": {
     "title": "Privacy Policy",

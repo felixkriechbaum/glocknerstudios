@@ -6,36 +6,50 @@
   },
   "hero": {
     "title": "Glocknerstudios",
-    "subtitle": "Indie-Entwickler aus Österreich",
-    "description": "Ich baue Web-Apps und SaaS-Produkte mit Leidenschaft für gutes Design und solide Technik."
+    "subtitle": "Felix Kriechbaum, Indie-Entwickler aus Österreich",
+    "description": "Ich baue Web-Apps, die ich selbst jeden Tag brauche, und betreibe sie auf eigenen Servern. Von der Idee bis zum Deployment.",
+    "cta_projects": "Projekte ansehen",
+    "map_label": "Höhenlinienkarte rund um den Gipfel des Großglockners, 3798 m"
   },
   "projects": {
     "title": "Projekte",
     "assetlink": {
       "name": "AssetLink",
       "description": "Deine Game-Asset-Bibliothek in der Cloud. Lade Assets hoch, sieh sie direkt im Browser an, organisiere deine Sammlung und exportiere für Unity, Godot & Co.",
-      "tags": "Nuxt · Vue · .NET · Firebase · S3"
+      "tags": "Nuxt, .NET, Firebase, S3"
     },
     "sharedplates": {
       "name": "SharedPlates",
       "description": "Gemeinsam kochen, gemeinsam genießen. Die Plattform zum Teilen und Entdecken von Rezepten in deiner Community.",
-      "tags": "Nuxt · Vue · Tailwind"
+      "tags": "Nuxt, Vue, Tailwind"
     },
-    "visit": "Besuchen"
+    "intro": "Vier Apps, die ich neben dem Job entwickle und betreibe. Jede ist live und wird benutzt.",
+    "letryvo": {
+      "name": "Letryvo",
+      "description": "Gmail, Outlook und jedes andere Postfach in einer App. Selbst gehostet, mit Push-Benachrichtigungen am Handy und am Desktop. Deine Mails bleiben bei dir.",
+      "tags": "Nuxt, IMAP/SMTP, OAuth, Web Push, PWA"
+    },
+    "budget": {
+      "name": "Budget",
+      "description": "Haushaltsbudget für zwei: holt die Umsätze direkt vom Bankkonto, sortiert sie per Regeln in Kategorien und zeigt, was im Monat noch übrig ist.",
+      "tags": "Nuxt, SQLite, Drizzle, Open Banking, PWA"
+    }
   },
   "about": {
     "title": "Über mich",
     "intro": "Hi, ich bin Felix — Softwareentwickler aus Österreich mit einer Leidenschaft für moderne Web-Technologien und saubere Architektur.",
     "background": "Hauptberuflich arbeite ich als Entwickler, nebenbei baue ich eigene Projekte die mich begeistern. Vom Frontend über Backend bis zur Infrastruktur — ich mag es, Produkte von der Idee bis zum Deployment zu begleiten.",
     "hobbies": "Als Ausgleich zum Büroalltag bin ich gerne am Rad, auf dem Badminton-Court oder in der Kletterhalle unterwegs. Die wichtigste Zeit gehört aber meiner Familie.",
-    "stack_title": "Tech-Stack",
-    "stack": "Vue / Nuxt · .NET / C# · TypeScript · Tailwind CSS · Firebase · Docker · PostgreSQL · S3",
-    "location": "Standort: Österreich"
+    "stack_title": "Werkzeuge",
+    "stack": "Vue und Nuxt, .NET und C#, TypeScript, Tailwind CSS, PostgreSQL und SQLite, Firebase, Docker, S3",
+    "location": "Münchendorf, Niederösterreich",
+    "location_title": "Standort"
   },
   "footer": {
     "privacy": "Datenschutz",
     "imprint": "Impressum",
-    "copyright": "© {year} Glocknerstudios. Alle Rechte vorbehalten."
+    "copyright": "© {year} Glocknerstudios. Alle Rechte vorbehalten.",
+    "email": "E-Mail"
   },
   "privacy": {
     "title": "Datenschutzerklärung",

@@ -32,8 +32,8 @@ export default defineNuxtConfig({
 
   fonts: {
     families: [
-      { name: 'DM Sans', provider: 'google' },
-      { name: 'Space Grotesk', provider: 'google' },
+      { name: 'Barlow', provider: 'google', weights: [400, 500, 600] },
+      { name: 'Barlow Semi Condensed', provider: 'google', weights: [600, 700] },
     ],
   },
 

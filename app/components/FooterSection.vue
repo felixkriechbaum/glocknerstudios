@@ -1,34 +1,32 @@
 <template>
-  <footer class="py-12 px-6 mt-8">
-    <div class="max-w-6xl mx-auto border-t border-slate-100 pt-10 flex flex-col md:flex-row items-center justify-between gap-6">
-      <div class="flex items-center gap-5">
-        <a
-          href="https://github.com/felixkriechbaum"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-slate-300 hover:text-glacier-600 transition-colors"
-          aria-label="GitHub"
-        >
-          <FontAwesomeIcon :icon="['fab', 'github']" class="w-5 h-5" />
-        </a>
-        <a
-          href="mailto:support@glocknerstudios.at"
-          class="text-slate-300 hover:text-glacier-600 transition-colors"
-          aria-label="Email"
-        >
-          <FontAwesomeIcon :icon="['fal', 'envelope']" class="w-5 h-5" />
-        </a>
+  <footer class="bg-rock px-6 py-12 text-snow/70">
+    <div class="mx-auto flex max-w-6xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
+      <div class="flex items-center gap-2.5 font-[family-name:var(--font-display)] text-lg font-bold text-snow">
+        <TrailMarker />
+        Glocknerstudios
       </div>
 
-      <div class="flex items-center gap-5 text-sm text-slate-400">
-        <NuxtLink to="/datenschutz" class="hover:text-glacier-700 transition-colors">
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-[15px]">
+        <a href="https://github.com/felixkriechbaum" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 transition-colors hover:text-snow">
+          <FontAwesomeIcon :icon="['fab', 'github']" class="h-4 w-4" />
+          GitHub
+        </a>
+        <a href="mailto:support@glocknerstudios.at" class="inline-flex items-center gap-2 transition-colors hover:text-snow">
+          <FontAwesomeIcon :icon="['fal', 'envelope']" class="h-4 w-4" />
+          {{ $t('footer.email') }}
+        </a>
+        <NuxtLink :to="localePath('/datenschutz')" class="transition-colors hover:text-snow">
           {{ $t('footer.privacy') }}
         </NuxtLink>
-        <NuxtLink to="/impressum" class="hover:text-glacier-700 transition-colors">
+        <NuxtLink :to="localePath('/impressum')" class="transition-colors hover:text-snow">
           {{ $t('footer.imprint') }}
         </NuxtLink>
-        <span class="text-slate-300">{{ $t('footer.copyright', { year: new Date().getFullYear() }) }}</span>
+        <span class="text-snow/45">{{ $t('footer.copyright', { year: new Date().getFullYear() }) }}</span>
       </div>
     </div>
   </footer>
 </template>
+
+<script setup lang="ts">
+const localePath = useLocalePath()
+</script>
